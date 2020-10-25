@@ -1,0 +1,1 @@
+To use the ping simple enter an IP address or a web address, i.e. "www.google.com"
